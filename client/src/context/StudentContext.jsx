@@ -184,7 +184,7 @@ export function StudentProvider({ children }) {
 
   const updateAppName = useCallback(
     (newName) => {
-      const trimmed = (newName || '').trim() || 'ScholarTrack';
+      const trimmed = (newName || '').trim() || 'Student Track';
       setSettings((prev) => ({ ...prev, appName: trimmed }));
       notify('Application settings saved.', 'success');
     },

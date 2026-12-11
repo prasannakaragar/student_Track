@@ -65,7 +65,7 @@ export default function Dashboard() {
     return (
       <div className="space-y-6">
         <EmptyState
-          title="Welcome to ScholarTrack"
+          title="Welcome to Student Track"
           description="No student records have been added yet. Add your first student with marks across the six subjects, or load sample demo data to explore the analytics."
           actionLabel="Add First Student"
           onAction={openAddModal}

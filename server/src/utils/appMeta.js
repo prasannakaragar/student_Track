@@ -1,5 +1,5 @@
 export const APP_INFO = {
-  name: 'ScholarTrack',
+  name: 'Student Track',
   fullTitle: 'Student Progress Tracker & Marks Analytics Dashboard',
   version: '1.0.0',
   storageMode: 'browser-localStorage',

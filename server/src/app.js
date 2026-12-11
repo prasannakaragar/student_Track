@@ -11,7 +11,7 @@ app.use(express.json());
 
 app.get('/', (_req, res) => {
   res.status(200).json({
-    name: 'ScholarTrack API',
+    name: 'Student Track API',
     status: 'running',
     healthEndpoint: '/api/health',
     infoEndpoint: '/api/info',

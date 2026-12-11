@@ -12,7 +12,7 @@ export function generateId() {
 }
 
 export const DEFAULT_SETTINGS = {
-  appName: 'ScholarTrack',
+  appName: 'Student Track',
 };
 
 /**
@@ -113,10 +113,14 @@ export function loadSettingsFromStorage() {
     const raw = window.localStorage.getItem(SETTINGS_STORAGE_KEY);
     if (!raw) return DEFAULT_SETTINGS;
     const parsed = JSON.parse(raw);
-    return {
+    const merged = {
       ...DEFAULT_SETTINGS,
       ...(parsed && typeof parsed === 'object' ? parsed : {}),
     };
+    if (merged.appName === 'ScholarTrack') {
+      merged.appName = DEFAULT_SETTINGS.appName;
+    }
+    return merged;
   } catch {
     return DEFAULT_SETTINGS;
   }

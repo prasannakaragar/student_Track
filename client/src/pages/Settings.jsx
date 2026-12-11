@@ -117,7 +117,7 @@ export default function Settings() {
               type="text"
               value={appNameInput}
               onChange={(e) => setAppNameInput(e.target.value)}
-              placeholder="ScholarTrack"
+              placeholder="Student Track"
               className="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100"
             />
           </div>

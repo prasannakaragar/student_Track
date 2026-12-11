@@ -1,4 +1,4 @@
-# ScholarTrack — Student Progress Tracker & Marks Analytics Dashboard
+# Student Track — Student Progress Tracker & Marks Analytics Dashboard
 
 A clean, minimal, and responsive Student Progress Tracking & Marks Analytics application structured with a React + Vite + Tailwind CSS frontend and a lightweight Node.js + Express backend. All student records are persisted locally in the browser using `localStorage` (no MongoDB or external database required).
 

@@ -28,7 +28,7 @@ function triggerDownload(content, filename, mimeType) {
 export function exportStudentsToJSON(students) {
   const payload = {
     exportedAt: new Date().toISOString(),
-    application: 'ScholarTrack',
+    application: 'Student Track',
     version: '1.0.0',
     recordCount: students.length,
     students,
