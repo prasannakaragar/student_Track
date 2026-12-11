@@ -116,7 +116,7 @@ Open **Settings** from the left navigation sidebar:
 This repository is preconfigured with [vercel.json](./vercel.json) and [client/vercel.json](./client/vercel.json) so you can deploy directly from GitHub:
 
 1. Import `prasannakaragar/student_Track` in Vercel.
-2. Leave the **Root Directory** as `.` (default) — Vercel will automatically install `client/`, run `npm run build --prefix client`, serve `client/dist`, and handle React Router SPA routes.
-   - *(Alternatively, if you set Root Directory to `client`, Vercel uses Vite preset + `client/vercel.json`.)*
+2. Leave the **Root Directory** as `.` (default) and ensure **Framework Preset** is **Vite** (not Express/Other — `vercel.json` sets `"framework": "vite"`, `"outputDirectory": "client/dist"`, and SPA rewrites).
+   - *(Alternatively, set Root Directory to `client` with Framework Preset **Vite**.)*
 3. Click **Deploy**. Since student records are persisted in browser `localStorage`, the deployed frontend works standalone with zero database setup.
 
